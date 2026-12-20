@@ -36,3 +36,5 @@ I design and build clean, fast, and professional websites that help businesses s
 ### 🔗 Connect With Me
 
 [![Discord](https://img.shields.io/badge/Discord-Join%20Server-5865F2?style=flat-square&logo=discord&logoColor=white)](https://discord.gg/Nq8rnBzWU4)
+
+## you can close write me a DM
